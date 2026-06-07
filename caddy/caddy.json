@@ -1,0 +1,25 @@
+{
+  "admin": {
+    "listen": "0.0.0.0:2019",
+    "enforce_origin": false
+  },
+  "apps": {
+    "http": {
+      "servers": {
+        "srv0": {
+          "listen": [":80"],
+          "routes": [
+            {
+              "handle": [
+                {
+                  "handler": "static_response",
+                  "body": "Caddy is running!"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

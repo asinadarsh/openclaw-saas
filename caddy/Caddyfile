@@ -1,0 +1,9 @@
+{ 
+ admin 0.0.0.0:2019 {
+    allow 172.19.0.0/16
+  }
+}
+
+:80 {
+  respond "Caddy is running!"
+}

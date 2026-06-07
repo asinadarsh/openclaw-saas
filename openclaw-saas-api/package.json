@@ -1,0 +1,33 @@
+{
+  "name": "openclaw-saas-api",
+  "version": "1.0.0",
+  "description": "Control-plane API that provisions a dedicated, isolated OpenClaw container + volume per user via the Docker Engine API, with dynamic Caddy reverse-proxy routing.",
+  "main": "start.js",
+  "scripts": {
+    "start": "node start.js",
+    "test": "mocha test/unit.test.js test/error.test.js",
+    "test:integration": "mocha test/integration.test.js"
+  },
+  "keywords": [
+    "docker",
+    "dockerode",
+    "saas",
+    "container-orchestration",
+    "express",
+    "caddy",
+    "multi-tenant"
+  ],
+  "author": "Adarsh Kumar Singh",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dockerode": "^4.0.9",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "chai": "^6.2.2",
+    "mocha": "^11.7.5",
+    "sinon": "^21.0.1",
+    "supertest": "^7.2.2"
+  }
+}
